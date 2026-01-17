@@ -34,7 +34,7 @@ export function SidebarNav() {
         <SidebarMenu>
           {menuItems.map((item) => (
             <SidebarMenuItem key={item.href}>
-              <Link href={item.href} legacyBehavior passHref>
+              <Link href={item.href}>
                 <SidebarMenuButton
                   isActive={pathname.startsWith(item.href)}
                   tooltip={{ children: item.label }}
@@ -50,7 +50,7 @@ export function SidebarNav() {
       <SidebarFooter>
          <SidebarMenu>
           <SidebarMenuItem>
-            <Link href="#" legacyBehavior passHref>
+            <Link href="#">
                 <SidebarMenuButton tooltip={{ children: 'Settings' }}>
                     <Settings />
                     <span>Settings</span>
@@ -58,7 +58,7 @@ export function SidebarNav() {
             </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
-             <Link href="/login" legacyBehavior passHref>
+             <Link href="/login">
                 <SidebarMenuButton tooltip={{ children: 'Logout' }}>
                     <LogOut />
                     <span>Logout</span>
